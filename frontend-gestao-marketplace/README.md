@@ -1,59 +1,82 @@
-# FrontendGestaoMarketplace
+# 🚀 Desafio de lançamento do curso de Angular na Rocketseat
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
+### ⚠️ **Instruções Importantes**
 
-## Development server
+- A branch **`01-layout-completo`** deve ser utilizada por quem deseja **iniciar o desafio do zero**, acompanhando os conteúdos e evoluindo o projeto passo a passo.  
 
-To start a local development server, run:
+- A branch **`main`** contém o projeto **finalizado**, de acordo com o que foi desenvolvido nos vídeos do desafio.  
 
-```bash
-ng serve
-```
+---
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 📂 Descrição do Projeto
 
-## Code scaffolding
+Este projeto é uma simulação de um sistema de gestão de produtos que inclui as seguintes funcionalidades:
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+* **Tela de Login**: Autenticação de usuários.
+* **Listagem de Produtos**: Exibição de produtos com opções de filtro por título e status.
+* **Tela de Criação de Produto**: Interface para adicionar novos produtos ao catálogo.
 
-```bash
-ng generate component component-name
-```
+O desafio é dividido em dois projetos, um frontend em Angular e um backend em Express, que estão localizados no mesmo repositório.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+### ▶️ Como Executar os Projetos
 
-## Building
+Para rodar a aplicação, você deve iniciar tanto o servidor do backend quanto o frontend em terminais separados.
 
-To build the project run:
+#### Backend (Express)
 
-```bash
-ng build
-```
+1.  Abra um terminal na pasta `backend-gestao-marketplace`.
+2.  Instale as dependências do projeto:
+    ```bash
+    npm install
+    ```
+3.  Execute o comando para iniciar o servidor:
+    ```bash
+    npm run dev
+    ```
+4.  👉 O servidor estará disponível em `http://localhost:3000`.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+#### Frontend (Angular)
 
-## Running unit tests
+1.  Abra um terminal na pasta `frontend-gestao-marketplace`.
+2.  Instale as dependências do projeto:
+    ```bash
+    npm install
+    ```
+3.  Execute o comando para iniciar a aplicação:
+    ```bash
+    ng serve
+    ```
+4.  👉 A aplicação estará disponível em `http://localhost:4200/`.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+---
 
-```bash
-ng test
-```
+### 🛠️ Instalações Necessárias
 
-## Running end-to-end tests
+Certifique-se de que as seguintes ferramentas estão instaladas em seu ambiente para que os projetos funcionem corretamente:
 
-For end-to-end (e2e) testing, run:
+* **Node.js**: Versão 22.19.0 (LTS).  
+* **Angular CLI**: Versão 20.  
+* **Insomnia**: Última versão para testar os endpoints do backend.  
+* **Visual Studio Code (VS Code)**: Última versão recomendada para edição de código.  
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### 💡 Extensões recomendadas do VS Code
 
-## Additional Resources
+Para melhorar a produtividade durante o desenvolvimento, recomenda-se instalar as seguintes extensões no **Visual Studio Code**:
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- **Angular Language Service** → Fornece autocompletar, dicas e suporte avançado ao desenvolvimento Angular.  
+- **Material Icon Theme** → Adiciona ícones visuais aos arquivos e pastas, facilitando a navegação no projeto.  
+- **Shades of Purple** → Tema moderno e vibrante para melhorar a experiência visual no editor.  
+- **Tailwind CSS IntelliSense** → Autocompletar e validação para classes do Tailwind CSS, tornando o uso mais ágil e confiável.  
+
+---
+
+### 📸 Recursos Adicionais
+
+* A pasta `imagens` na raiz do repositório contém imagens que podem ser usadas para teste ao criar um novo produto.
+* O arquivo `insomnia-backend.yaml`, localizado na pasta `backend-gestao-marketplace`, contém a coleção de endpoints que pode ser importada no Insomnia para facilitar os testes da API.
+
+---
